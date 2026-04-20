@@ -1,0 +1,15 @@
+{
+  "name": "study-assistant",
+  "version": "1.0.0",
+  "description": "AI-Powered Study Assistant — Full Stack App",
+  "private": true,
+  "scripts": {
+    "dev":        "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "migrate":    "npm run migrate --prefix server",
+    "install:all":"npm install --prefix client && npm install --prefix server",
+    "build":      "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
